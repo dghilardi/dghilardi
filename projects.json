@@ -1,0 +1,58 @@
+{
+  "username": "dghilardi",
+  "theme": {
+    "bg": "#15120E",
+    "badgeBg": "#1E1913",
+    "accent": "#F59E0B",
+    "text": "#E7E5E4",
+    "textHighlight": "#FDE68A",
+    "border": "#F59E0B",
+    "borderOpacity": 0.32
+  },
+  "projects": [
+    {
+      "slug": "lekton",
+      "title": "lekton",
+      "url": "https://github.com/dghilardi/lekton",
+      "description": "High-performance, dynamic Internal Developer Portal with RBAC and live OpenAPI/AsyncAPI docs.",
+      "badges": [
+        { "label": "Rust", "color": "#DEA584" },
+        { "label": "TypeScript", "color": "#3178C6" },
+        { "label": "Docker", "color": "#2496ED" }
+      ]
+    },
+    {
+      "slug": "megaphone",
+      "title": "megaphone",
+      "url": "https://github.com/dghilardi/megaphone",
+      "description": "Reverse proxy & broker for long-running requests and HTTP streaming, with K8s operator and SDKs.",
+      "badges": [
+        { "label": "Rust", "color": "#DEA584" },
+        { "label": "Kubernetes", "color": "#326CE5" },
+        { "label": "TypeScript", "color": "#3178C6" }
+      ]
+    },
+    {
+      "slug": "hailstorm",
+      "title": "hailstorm",
+      "url": "https://github.com/dghilardi/hailstorm",
+      "description": "Distributed load testing framework with Rune-scriptable bots and cross-platform desktop UI.",
+      "badges": [
+        { "label": "Rust", "color": "#DEA584" },
+        { "label": "Tauri", "color": "#FFC131" },
+        { "label": "React", "color": "#61DAFB" }
+      ]
+    },
+    {
+      "slug": "panrelease",
+      "title": "panrelease",
+      "url": "https://github.com/dghilardi/panrelease",
+      "description": "Release Cargo, npm, Maven & Gradle manifests together with one version and changelog.",
+      "badges": [
+        { "label": "Rust", "color": "#DEA584" },
+        { "label": "CLI", "color": "#F59E0B" },
+        { "label": "Git", "color": "#F05032" }
+      ]
+    }
+  ]
+}

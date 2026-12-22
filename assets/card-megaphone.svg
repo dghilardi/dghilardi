@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="152" viewBox="0 0 410 152" role="img" aria-label="megaphone">
+  <rect x="0.5" y="0.5" width="409" height="151" rx="2" fill="#15120E" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="1" y="1" width="408" height="2.5" fill="#F59E0B" fill-opacity="0.9"/>
+  <text x="205.0" y="38" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700" letter-spacing="0.4">megaphone</text>
+  <text x="205.0" y="66" text-anchor="middle" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Reverse proxy &amp; broker for long-running requests</text>
+  <text x="205.0" y="84" text-anchor="middle" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">and HTTP streaming, with K8s operator and SDKs.</text>
+  <g transform="translate(76.0, 113)">
+    <rect width="54" height="22" rx="1.5" fill="#1E1913" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="8" y="8" width="6" height="6" rx="1" fill="#DEA584"/>
+    <text x="19" y="14.5" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4">RUST</text>
+  </g>
+  <g transform="translate(137.0, 113)">
+    <rect width="95" height="22" rx="1.5" fill="#1E1913" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="8" y="8" width="6" height="6" rx="1" fill="#326CE5"/>
+    <text x="19" y="14.5" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4">KUBERNETES</text>
+  </g>
+  <g transform="translate(239.0, 113)">
+    <rect width="95" height="22" rx="1.5" fill="#1E1913" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="8" y="8" width="6" height="6" rx="1" fill="#3178C6"/>
+    <text x="19" y="14.5" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4">TYPESCRIPT</text>
+  </g>
+</svg>

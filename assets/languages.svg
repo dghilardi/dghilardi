@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="168" viewBox="0 0 440 168" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="22" y="50" width="396" height="9" rx="1.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="167" rx="2" fill="#15120E" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="1" y="1" width="438" height="2.5" fill="#F59E0B" fill-opacity="0.9"/>
+  <text x="22" y="33" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.3">Most Used Languages</text>
+  <rect x="22" y="50" width="396" height="9" rx="1.5" fill="#FFFFFF" fill-opacity="0.08"/>
+  <g clip-path="url(#bar-clip)">
+    <rect x="22.00" y="50" width="239.44" height="9" fill="#dea584"/>
+    <rect x="261.44" y="50" width="109.77" height="9" fill="#f34b7d"/>
+    <rect x="371.21" y="50" width="20.01" height="9" fill="#3178c6"/>
+    <rect x="391.22" y="50" width="15.39" height="9" fill="#555555"/>
+    <rect x="406.61" y="50" width="6.25" height="9" fill="#663399"/>
+    <rect x="412.86" y="50" width="5.14" height="9" fill="#f1e05a"/>
+  </g>
+  <g>
+    <rect x="22.0" y="76" width="8" height="8" rx="1" fill="#dea584"/>
+    <text x="36.0" y="84" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Rust</text>
+    <text x="206.0" y="84" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">57.5%</text>
+  </g>
+  <g>
+    <rect x="230.0" y="76" width="8" height="8" rx="1" fill="#f34b7d"/>
+    <text x="244.0" y="84" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">C++</text>
+    <text x="418.0" y="84" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">26.4%</text>
+  </g>
+  <g>
+    <rect x="22.0" y="102" width="8" height="8" rx="1" fill="#3178c6"/>
+    <text x="36.0" y="110" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
+    <text x="206.0" y="110" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">4.8%</text>
+  </g>
+  <g>
+    <rect x="230.0" y="102" width="8" height="8" rx="1" fill="#555555"/>
+    <text x="244.0" y="110" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">C</text>
+    <text x="418.0" y="110" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">3.7%</text>
+  </g>
+  <g>
+    <rect x="22.0" y="128" width="8" height="8" rx="1" fill="#663399"/>
+    <text x="36.0" y="136" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">CSS</text>
+    <text x="206.0" y="136" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">1.5%</text>
+  </g>
+  <g>
+    <rect x="230.0" y="128" width="8" height="8" rx="1" fill="#f1e05a"/>
+    <text x="244.0" y="136" fill="#E7E5E4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">JavaScript</text>
+    <text x="418.0" y="136" text-anchor="end" fill="#FDE68A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">1.2%</text>
+  </g>
+</svg>
