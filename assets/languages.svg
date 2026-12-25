@@ -9,12 +9,12 @@
   <text x="22" y="33" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.3">Most Used Languages</text>
   <rect x="22" y="50" width="396" height="9" rx="1.5" fill="#FFFFFF" fill-opacity="0.08"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="22.00" y="50" width="239.04" height="9" fill="#dea584"/>
-    <rect x="261.04" y="50" width="109.39" height="9" fill="#f34b7d"/>
-    <rect x="370.44" y="50" width="20.48" height="9" fill="#3178c6"/>
-    <rect x="390.92" y="50" width="15.34" height="9" fill="#555555"/>
-    <rect x="406.26" y="50" width="6.22" height="9" fill="#663399"/>
-    <rect x="412.48" y="50" width="5.52" height="9" fill="#f1e05a"/>
+    <rect x="22.00" y="50" width="239.13" height="9" fill="#dea584"/>
+    <rect x="261.13" y="50" width="109.33" height="9" fill="#f34b7d"/>
+    <rect x="370.46" y="50" width="20.47" height="9" fill="#3178c6"/>
+    <rect x="390.94" y="50" width="15.33" height="9" fill="#555555"/>
+    <rect x="406.27" y="50" width="6.22" height="9" fill="#663399"/>
+    <rect x="412.49" y="50" width="5.51" height="9" fill="#f1e05a"/>
   </g>
   <g>
     <rect x="22.0" y="76" width="8" height="8" rx="1" fill="#dea584"/>
